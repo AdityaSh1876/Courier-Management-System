@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Courier System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <h2>Admin Dashboard</h2>
+        <table id="bookingTable">
+            <thead>
+                <tr>
+                    <th>Tracking ID</th>
+                    <th>Sender</th>
+                    <th>Receiver</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Dummy data -->
+                <tr>
+                    <td>CR001</td>
+                    <td>Alice</td>
+                    <td>Bob</td>
+                    <td id="status-CR001">In Transit</td>
+                    <td><button onclick="trackCourier('CR001')">Track</button></td>
+                </tr>
+                <tr>
+                    <td>CR002</td>
+                    <td>Charlie</td>
+                    <td>David</td>
+                    <td id="status-CR002">Dispatched</td>
+                    <td><button onclick="trackCourier('CR002')">Track</button></td>
+                </tr>
+                <tr>
+                    <td>CR003</td>
+                    <td>Eve</td>
+                    <td>Frank</td>
+                    <td id="status-CR003">Delivered</td>
+                    <td><button onclick="trackCourier('CR003')">Track</button></td>
+                </tr>
+            </tbody>
+        </table>
+        <button onclick="logout()">Logout</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
