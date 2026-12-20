@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Courier</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Book a Courier</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="track.html">Track Courier</a>
+    </nav>
+  </header>
+
+  <main>
+    <form id="bookingForm">
+      <h2>Sender Details</h2>
+      <input type="text" placeholder="Sender Name" required>
+      <input type="text" placeholder="Sender Mobile" required>
+      <textarea placeholder="Sender Address" required></textarea>
+
+      <h2>Receiver Details</h2>
+      <input type="text" placeholder="Receiver Name" required>
+      <input type="text" placeholder="Receiver Mobile" required>
+      <textarea placeholder="Receiver Address" required></textarea>
+
+      <h2>Parcel Details</h2>
+      <input type="number" placeholder="Weight (kg)" required>
+      <input type="text" placeholder="Parcel Type (Documents, Box...)" required>
+
+      <button type="submit">Generate Tracking ID</button>
+    </form>
+
+    <p id="trackingIdResult"></p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
