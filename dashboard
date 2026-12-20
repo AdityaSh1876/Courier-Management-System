@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - CourierSys</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="dashboard-header">
+    <h1>📦 CourierSys - Admin Dashboard</h1>
+    <a href="login.html" class="btn logout">Logout</a>
+  </header>
+
+  <main class="dashboard">
+    <section class="add-courier">
+      <h2>Add New Courier</h2>
+      <form id="courierForm">
+        <input type="text" id="cid" placeholder="Courier ID" required>
+        <input type="text" id="sender" placeholder="Sender Name" required>
+        <input type="text" id="receiver" placeholder="Receiver Name" required>
+        <input type="text" id="status" placeholder="Status (e.g. In Transit)" required>
+        <button type="submit" class="btn">Add Courier</button>
+      </form>
+    </section>
+
+    <section class="courier-list">
+      <h2>All Couriers</h2>
+      <table id="courierTable">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Sender</th>
+            <th>Receiver</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Rows will be added dynamically -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script>
+    const courierForm = document.getElementById("courierForm");
+    const courierTable = document.getElementById("courierTable").getElementsByTagName("tbody")[0];
+
+    courierForm.addEventListener("submit", function(e){
+      e.preventDefault();
+
+      let id = document.getElementById("cid").value;
+      let sender = document.getElementById("sender").value;
+      let receiver = document.getElementById("receiver").value;
+      let status = document.getElementById("status").value;
+
+      let newRow = courierTable.insertRow();
+      newRow.innerHTML = `
+        <td>${id}</td>
+        <td>${sender}</td>
+        <td>${receiver}</td>
+        <td>${status}</td>
+      `;
+
+      courierForm.reset();
+    });
+  </script>
+</body>
+</html>
