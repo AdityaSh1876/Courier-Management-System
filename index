@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courier Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Courier<span>aos</span></div>
+      <ul class="nav-links">
+		<li><a href="index.html">Home</a></li>
+		<li><a href="book.html">Book</a></li>
+        <li><a href="#services">Services</a></li>
+		<li><a href="admin.html">admin</a></li>
+		<li><a href="#login">login</a></li>
+        <li><a href="#tracking">Track</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>E-Courier</h2>
+    <div class="service-boxes">
+      <div class="box">
+        <h3>Pickup</h3>
+        <p>Schedule a pickup from your doorstep with ease.</p>
+      </div>
+      <div class="box">
+        <h3>Delivery</h3>
+        <p>Reliable and fast delivery to any location nationwide.</p>
+      </div>
+      <div class="box">
+        <h3>Tracking</h3>
+        <p>Real-time tracking to stay updated about your package.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tracking Section -->
+  <section id="tracking" class="tracking">
+    <h2>Track Your Courier</h2>
+    <form id="trackForm">
+      <input type="text" id="trackingId" placeholder="Enter Tracking ID">
+      <button type="submit" class="btn">Track</button>
+    </form>
+    <p id="trackingResult"></p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@couriersys.com | Phone: +91 98765 43210</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Courier Management System | Designed by Aditya</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
